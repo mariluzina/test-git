@@ -1,4 +1,3 @@
-# коди операторів
 codes = {"050": "Vodafone", "066": "Vodafone", "095": "Vodafone", "099": "Vodafone",
          "067": "Kyivstar", "068": "Kyivstar", "096": "Kyivstar", "097": "Kyivstar", "098": "Kyivstar",
          "063": "lifecell", "073": "lifecell", "093": "lifecell"}

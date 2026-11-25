@@ -15,6 +15,5 @@ for i in range(n):
 
 # зміна порядку символів на протилежний
 lines[max_i][max_j] = lines[max_i][max_j][::-1]
-
 for i in range(n):
     print(" ".join(lines[i]))
