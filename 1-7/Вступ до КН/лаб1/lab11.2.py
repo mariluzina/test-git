@@ -1,7 +1,5 @@
 import json
 
-# Словник містить назви літер англійського алфавіту
-# та частоту їх появи у тексті
 data = {
     "a": 8, "b": 2, "c": 3, "d": 4, "e": 12,
     "f": 2, "g": 2, "h": 6, "i": 7, "j": 1,
@@ -11,7 +9,6 @@ data = {
     "z": 1
 }
 
-# Запис словника у JSON-файл
 with open("letters17.json", "w", encoding="utf-8") as write_file:
     json.dump(data, write_file, indent=4)
 

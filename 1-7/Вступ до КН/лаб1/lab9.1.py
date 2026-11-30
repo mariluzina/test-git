@@ -10,7 +10,6 @@ f = open(path, "r", encoding="utf-8")
 lines = f.readlines()
 f.close()
 
-# перше завдання
 D = dict()
 for line in lines:
     number = line.strip()
@@ -23,7 +22,6 @@ for line in lines:
             D[oper] = 1
 print(D)
 
-# друге завдання
 best = ""
 for oper in D:
     if best == "" or D[oper] > D[best]:

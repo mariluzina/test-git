@@ -9,4 +9,3 @@ D[s3[0]] = s3[1]
 
 for keys in D:
     print(keys, ': ', D[keys])
-
